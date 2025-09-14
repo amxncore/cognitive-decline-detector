@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# Streamlit
+.streamlit/
+
+# Temp files
+temp_*.wav
+*.mp3
+*.wav
